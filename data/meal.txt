@@ -1,0 +1,102 @@
+Apple
+Banana
+Orange
+Carrot
+Broccoli
+Chicken Breast
+Salmon
+Brown Rice
+Whole Wheat Bread
+Olive Oil
+Tomato
+Lettuce
+Cucumber
+Bell Pepper
+Spinach
+Eggs
+Milk
+Cheese
+Yogurt
+Almonds
+Peanut Butter
+Oats
+Pasta
+Beef
+Pork
+Turkey
+Tuna
+Cod
+Shrimp
+Garlic
+Onion
+Potato
+Sweet Potato
+Asparagus
+Green Beans
+Peas
+Mushrooms
+Zucchini
+Eggplant
+Avocado
+Lemon
+Lime
+Strawberry
+Blueberry
+Raspberry
+Watermelon
+Grapes
+Mango
+Pineapple
+Papaya
+Coconut
+Walnuts
+Cashews
+Sunflower Seeds
+Chickpeas
+Lentils
+Black Beans
+Kidney Beans
+Tofu
+Tempeh
+Quinoa
+Barley
+Corn
+Cabbage
+Kale
+Radish
+Beet
+Ginger
+Turmeric
+Black Pepper
+Salt
+Honey
+Maple Syrup
+Vinegar
+Soy Sauce
+Mustard
+Ketchup
+Mayonnaise
+Butter
+Cream
+Feta Cheese
+Mozzarella
+Cheddar
+Brie
+Yogurt Greek
+Cottage Cheese
+Halibut
+Mackerel
+Sardines
+Anchovies
+Crab
+Lobster
+Clams
+Mussels
+Oysters
+Scallops
+Duck
+Lamb
+Venison
+Veal
+Prosciutto
+Bacon
